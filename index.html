@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Meeting Prep Agent</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+
+    <h2>Meeting AI</h2>
+
+    <ul>
+        <li><a href="#"><i class="fas fa-home"></i> Dashboard</a></li>
+
+        <li><a href="#schedule"><i class="fas fa-calendar"></i> Schedule</a></li>
+
+        <li><a href="#history"><i class="fas fa-history"></i> History</a></li>
+
+        <li><a href="#tasks"><i class="fas fa-list-check"></i> Tasks</a></li>
+
+        <li><a href="#assistant"><i class="fas fa-robot"></i> AI Assistant</a></li>
+
+        <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+    </ul>
+
+</div>
+
+<!-- Main Content -->
+
+<div class="main">
+
+<header>
+
+<h1>AI Meeting Prep Agent</h1>
+
+<div class="header-buttons">
+
+<input type="text"
+id="search"
+placeholder="Search meetings...">
+
+<button id="darkModeBtn">
+<i class="fas fa-moon"></i>
+</button>
+
+</div>
+
+</header>
+
+<!-- Dashboard Cards -->
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Meetings</h3>
+<h2 id="meetingCount">0</h2>
+</div>
+
+<div class="card">
+<h3>Pending Tasks</h3>
+<h2 id="taskCount">0</h2>
+</div>
+
+<div class="card">
+<h3>Upcoming</h3>
+<h2 id="upcomingCount">0</h2>
+</div>
+
+</div>
+
+<!-- Schedule Meeting -->
+
+<section id="schedule">
+
+<h2>Schedule Meeting</h2>
+
+<div class="form">
+
+<input
+type="text"
+id="title"
+placeholder="Meeting Title">
+
+<input
+type="text"
+id="client"
+placeholder="Client Name">
+
+<input
+type="date"
+id="date">
+
+<textarea
+id="notes"
+placeholder="Meeting Notes"></textarea>
+
+<button onclick="saveMeeting()">
+Save Meeting
+</button>
+
+</div>
+
+</section>
+
+<!-- Meeting History -->
+
+<section id="history">
+
+<h2>Meeting History</h2>
+
+<div id="meetingList">
+
+<!-- Meetings appear here -->
+
+</div>
+
+</section>
+
+<!-- AI Assistant -->
+
+<section id="assistant">
+
+<h2>AI Meeting Assistant</h2>
+
+<div class="ai-box">
+
+<p id="summary">
+
+Click below to generate a meeting summary.
+
+</p>
+
+<button onclick="generateSummary()">
+
+Generate AI Summary
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Tasks -->
+
+<section id="tasks">
+
+<h2>Task Manager</h2>
+
+<div class="task-input">
+
+<input
+type="text"
+id="taskText"
+placeholder="Enter task">
+
+<button onclick="addTask()">
+
+Add Task
+
+</button>
+
+</div>
+
+<ul id="taskList">
+
+</ul>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+
+© 2026 AI Meeting Prep Agent |
+Built with HTML, CSS & JavaScript
+
+</p>
+
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
