@@ -1,5 +1,6 @@
-streamlit
+flask
+gunicorn
 groq
 python-dotenv
 hindsight-client
-flask
+streamlit
